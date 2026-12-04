@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Practice: 10 Exercises</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">JavaScript practice</p>
+          <h1>10 JavaScript Exercises</h1>
+          <p class="subtitle">Arrays, objects, functions, and DOM interaction.</p>
+        </div>
+        <div class="toolbar">
+          <button id="runAllButton" class="primary-button">Run all exercises</button>
+          <button id="resetAllButton" class="secondary-button">Reset page</button>
+          <p class="progress" id="progressText" aria-live="polite">0 of 10 complete</p>
+        </div>
+      </header>
+
+      <section class="exercise-grid" aria-label="JavaScript exercises">
+        <article class="exercise">
+          <span class="exercise-number">01</span>
+          <h2>1. Double every number</h2>
+          <p class="input-label">Array: [1, 2, 3, 4]</p>
+          <button id="exercise1" class="run-button">Run exercise</button>
+          <output id="output1" class="result"><span>Waiting</span></output>
+        </article>
+
+        <article class="exercise">
+          <span class="exercise-number">02</span>
+          <h2>2. Find even numbers</h2>
+          <p class="input-label">Array: [1, 2, 3, 4, 5, 6]</p>
+          <button id="exercise2" class="run-button">Run exercise</button>
+          <output id="output2" class="result"><span>Waiting</span></output>
+        </article>
+
+        <article class="exercise">
+          <span class="exercise-number">03</span>
+          <h2>3. Find an object</h2>
+          <p class="input-label">Find the person named Maya</p>
+          <button id="exercise3" class="run-button">Run exercise</button>
+          <output id="output3" class="result"><span>Waiting</span></output>
+        </article>
+
+        <article class="exercise">
+          <span class="exercise-number">04</span>
+          <h2>4. Merge objects</h2>
+          <p class="input-label">Combine name and course objects</p>
+          <button id="exercise4" class="run-button">Run exercise</button>
+          <output id="output4" class="result"><span>Waiting</span></output>
+        </article>
+
+        <article class="exercise">
+          <span class="exercise-number">05</span>
+          <h2>5. Greeting function</h2>
+          <label for="nameInput">Name</label>
+          <input id="nameInput" value="Sam" />
+          <button id="exercise5" class="run-button">Run exercise</button>
+          <output id="output5" class="result"><span>Waiting</span></output>
+        </article>
+
+        <article class="exercise">
+          <span class="exercise-number">06</span>
+          <h2>6. Calculate factorial</h2>
+          <label for="factorialInput">Number</label>
+          <input id="factorialInput" type="number" min="0" max="20" value="5" />
+          <button id="exercise6" class="run-button">Run exercise</button>
+          <output id="output6" class="result"><span>Waiting</span></output>
+        </article>
+
+        <article class="exercise exercise-dom">
+          <span class="exercise-number">07</span>
+          <h2>7. Change displayed text</h2>
+          <p id="textTarget">Original text</p>
+          <button id="exercise7" class="run-button">Change text</button>
+          <output id="output7" class="result"><span>Waiting</span></output>
+        </article>
+
+        <article class="exercise exercise-dom" id="colorCard">
+          <span class="exercise-number">08</span>
+          <h2>8. Toggle card color</h2>
+          <p>Click the button to change this card's color.</p>
+          <button id="exercise8" class="run-button">Toggle color</button>
+          <output id="output8" class="result"><span>Waiting</span></output>
+        </article>
+
+        <article class="exercise">
+          <span class="exercise-number">09</span>
+          <h2>9. Add a list item</h2>
+          <label for="itemInput">Item</label>
+          <input id="itemInput" value="Learn DOM" />
+          <button id="exercise9" class="run-button">Add item</button>
+          <ul id="itemList" aria-live="polite"></ul>
+          <output id="output9" class="result"><span>Waiting</span></output>
+        </article>
+
+        <article class="exercise">
+          <span class="exercise-number">10</span>
+          <h2>10. Counter</h2>
+          <div class="counter">
+            <button id="decrementButton" aria-label="Decrease count">-</button>
+            <strong id="counterValue">0</strong>
+            <button id="incrementButton" aria-label="Increase count">+</button>
+          </div>
+          <button id="exercise10" class="run-button">Reset counter</button>
+          <output id="output10" class="result"><span>Waiting</span></output>
+        </article>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
